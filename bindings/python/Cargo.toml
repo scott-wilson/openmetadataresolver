@@ -11,6 +11,3 @@ crate-type = ["cdylib"]
 [dependencies]
 pyo3 = { version = "0.26.0", features = ["extension-module"] }
 base_openmetadataresolver = { path = "../../", package = "openmetadataresolver" }
-pyo3-async-runtimes = { version = "0.26.0", features = ["attributes", "tokio-runtime"] }
-tokio = "1.47.1"
-async-trait = "0.1.89"
